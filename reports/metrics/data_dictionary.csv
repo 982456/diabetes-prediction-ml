@@ -1,0 +1,10 @@
+feature,dtype,description
+Glucose,float64,
+Serum_Insulin,float64,
+BMI,float64,
+Age_Group_young,float64,
+BMI_Category_normal,float64,
+BMI_Category_obese,float64,
+Glucose_Category_diabetes,float64,
+Glucose_Category_normal,float64,
+Class,int64,
